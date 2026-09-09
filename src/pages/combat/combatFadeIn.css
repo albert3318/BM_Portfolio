@@ -1,0 +1,16 @@
+.page-enter {
+    animation: pageFadeIn 2.0s ease-out forwards;
+}
+
+
+@keyframes pageFadeIn {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
